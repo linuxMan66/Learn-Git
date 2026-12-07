@@ -1,2 +1,4 @@
 # Learn-Git
 I am new to git just creating this repo to learn it
+
+I just added a new line to README.md file on this first commit on the feature_1 branch
